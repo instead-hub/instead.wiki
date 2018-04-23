@@ -17,7 +17,7 @@
 
 ## Packaging status on Repology
 
-*"Repology"* web-site provide info about current packaging status of **INSTEAD** for different platforms:
+*"Repology"* web-site provide info about current packaging status of **INSTEAD** for different platforms by it's maintainers (that mostly NOT affiliated with "INSTEAD" developers):
 
 - https://repology.org/metapackage/instead/versions
 
