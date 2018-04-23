@@ -1,12 +1,15 @@
 [***Latest source release***](https://github.com/instead-hub/instead/releases/latest): ![Check latest release version](https://img.shields.io/github/release/instead-hub/instead.svg) ![GitHub Release Date](https://img.shields.io/github/release-date/instead-hub/instead.svg)
 
-- [Binary builds for each platform](#binary-builds-for-each-platform)
-  - [Packaging status on Repology](#packaging-status-on-repology)
+- https://github.com/instead-hub/instead/releases/download/3.2.1/instead_3.2.1.tar.gz
+  - https://github.com/instead-hub/instead/releases/download/3.2.1/instead_3.2.1.tar.gz.asc
 
-*Latest official binary builds*:
+***Latest official binary builds***:
 
 - https://github.com/instead-hub/instead/releases/tag/3.2.1
 - https://sourceforge.net/projects/instead/files/instead/3.2.1/
+
+- [Binary builds for each platform](#binary-builds-for-each-platform)
+  - [Packaging status on Repology](#packaging-status-on-repology)
 
 # Binary builds for each platform
 
