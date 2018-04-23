@@ -5,7 +5,7 @@
 
 | Platform/OS | Link | Packaging status | Maintainer | on Github |
 | :--- | :---: | :---: | :---: | :---: |
-| **Symbain 9.x**, **S60v3**, **S60v5** (.sis) | [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/instead-3.2.1.sis) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
+| **Symbain 9.x**, **S60** (.sis) | [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/instead-3.2.1.sis) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 
 > NOTE: This info could be outdated! If you has any questions - ask it in [**issues**](https://github.com/Symbian9/azpainter/issues) section!
 
