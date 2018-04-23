@@ -12,7 +12,7 @@
 
 | Platform/OS | Link | Packaging status | Maintainer | on Github |
 | :--- | :---: | :---: | :---: | :---: |
-| **Android** (.apk) | [Instead-NG](https://nlbproject.com/dist/instead/) / [Play Market](https://play.google.com/store/apps/details?id=com.nlbhub.instead.launcher) | 3.2.0 | SilentLexx/NLB Project | antokolos |
+| **Android** (.apk) | [Instead-NG](https://nlbproject.com/dist/instead/) / [Play Market](https://play.google.com/store/apps/details?id=com.nlbhub.instead.launcher) | 3.2.0 | SilentLexx/NLB Project | [Antokolos](https://github.com/Antokolos/instead-android-ng) |
 | **Canoo** (.zip) | [sourceforge](https://sourceforge.net/projects/instead/files/instead/3.2.0/instead-3.2.0-caanoo.zip/download) | 3.2.0 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **Gentoo** (.ebuild) | [instead-wiki](https://instead.syscall.ru/wiki/ru/install/gentoo) | ??? | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **HTML5**/**EMSCRIPTEN** (.zip) | [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/instead-em-3.2.1.zip) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
@@ -23,6 +23,7 @@
 | **Symbain 9.x**, **S60** (.sis) | [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/instead-3.2.1.sis) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **Ubuntu** (.deb)| [PPA](https://launchpad.net/~gl00my/+archive/ubuntu/instead) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **Windows**, installer (.exe) | [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/instead-3.2.1.exe) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
+| **Windows**, Kit (.exe) | [sourceforge](https://sourceforge.net/projects/instead/files/instead/3.2.0/instead-kit-3.2.0.exe/download) | 3.2.0 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **Windows**, portable (.zip) | [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/instead-3.2.1.zip) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **Windows CE** (.zip) |[sourceforge](https://sourceforge.net/projects/instead/files/instead/3.2.0/instead-3.2.0-wince.zip/download) | 3.2.0 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 
