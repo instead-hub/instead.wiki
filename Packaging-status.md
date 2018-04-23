@@ -3,10 +3,11 @@
 - https://github.com/instead-hub/instead/releases/download/3.2.1/instead_3.2.1.tar.gz
   - https://github.com/instead-hub/instead/releases/download/3.2.1/instead_3.2.1.tar.gz.asc
 
-***Latest official binary builds***:
+***Official binary builds***:
 
-- https://github.com/instead-hub/instead/releases/tag/3.2.1
-- https://sourceforge.net/projects/instead/files/instead/3.2.1/
+- https://github.com/instead-hub/instead/releases/
+- https://sourceforge.net/projects/instead/files/instead/
+- http://instead.syscall.ru/instead/
 
 # Binary builds for each platform
 
