@@ -7,6 +7,7 @@
 
 | Platform/OS | Link | Packaging status | Maintainer | on Github |
 | :--- | :---: | :---: | :---: | :---: |
+| **Android** (.apk) | [instead-ng](https://nlbproject.com/dist/instead/)/[Play Market](https://play.google.com/store/apps/details?id=com.nlbhub.instead.launcher) | 3.2.0 | SilentLexx/NLB Project | antokolos |
 | **macOS**, **OSX** (.dmg)| [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/Instead-3.2.1.dmg) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **Symbain 9.x**, **S60** (.sis) | [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/instead-3.2.1.sis) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **Ubuntu** (.deb)| [PPA](https://launchpad.net/~gl00my/+archive/ubuntu/instead) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
