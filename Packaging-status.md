@@ -13,7 +13,7 @@
 | **Windows**, installer (.exe) | [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/instead-3.2.1.exe) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **Windows**, portable (.zip) | [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/instead-3.2.1.zip) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 
-> NOTE: This info could be outdated! If you has any questions - ask it in [**issues**](https://github.com/Symbian9/azpainter/issues) section!
+> NOTE: This info could be outdated! If you has any questions - ask it in [**issues**](https://github.com/instead-hub/instead/issues) section!
 
 ## Packaging status on Repology
 
@@ -23,4 +23,4 @@
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/instead.svg)](https://repology.org/metapackage/instead/versions)
 
-> NOTE: This info could be outdated! If you has any questions - ask it in [**issues**](https://github.com/Symbian9/azpainter/issues) section!
+> NOTE: This info could be outdated! If you has any questions - ask it in [**issues**](https://github.com/instead-hub/instead/issues) section!
