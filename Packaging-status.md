@@ -24,5 +24,3 @@
 [![Packaging status](https://repology.org/badge/vertical-allrepos/instead.svg)](https://repology.org/metapackage/instead/versions)
 
 > NOTE: This info could be outdated! If you has any questions - ask it in [**issues**](https://github.com/Symbian9/azpainter/issues) section!
-> 
->  Info about all known builds (official & un-official) described above!
