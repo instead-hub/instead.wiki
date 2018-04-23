@@ -7,7 +7,7 @@
 
 | Platform/OS | Link | Packaging status | Maintainer | on Github |
 | :--- | :---: | :---: | :---: | :---: |
-| macOS, OSX (.dmg)| [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/Instead-3.2.1.dmg) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
+| **macOS**, **OSX** (.dmg)| [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/Instead-3.2.1.dmg) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **Symbain 9.x**, **S60** (.sis) | [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/instead-3.2.1.sis) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **Ubuntu** (.deb)| [PPA](https://launchpad.net/~gl00my/+archive/ubuntu/instead) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **Windows**, installer (.exe) | [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/instead-3.2.1.exe) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
