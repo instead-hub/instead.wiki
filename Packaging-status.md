@@ -8,6 +8,7 @@
 | Platform/OS | Link | Packaging status | Maintainer | on Github |
 | :--- | :---: | :---: | :---: | :---: |
 | **Android** (.apk) | [Instead-NG](https://nlbproject.com/dist/instead/) / [Play Market](https://play.google.com/store/apps/details?id=com.nlbhub.instead.launcher) | 3.2.0 | SilentLexx/NLB Project | antokolos |
+| **Gentoo** (.ebuild) | [instead-wiki](https://instead.syscall.ru/wiki/ru/install/gentoo) | ??? | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **macOS**, **OSX** (.dmg)| [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/Instead-3.2.1.dmg) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **SailfishOS** (.armv7hl.rpm) | [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/instead-3.2.1.armv7hl.rpm) / [Open Repos](https://openrepos.net/content/gl00my/instead) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **Symbain 9.x**, **S60** (.sis) | [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/instead-3.2.1.sis) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
