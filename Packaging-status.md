@@ -8,9 +8,6 @@
 - https://github.com/instead-hub/instead/releases/tag/3.2.1
 - https://sourceforge.net/projects/instead/files/instead/3.2.1/
 
-- [Binary builds for each platform](#binary-builds-for-each-platform)
-  - [Packaging status on Repology](#packaging-status-on-repology)
-
 # Binary builds for each platform
 
 | Platform/OS | Link | Packaging status | Maintainer | on Github |
