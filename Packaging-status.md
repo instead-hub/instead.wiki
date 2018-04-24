@@ -16,7 +16,7 @@
 | **Android** (.apk) | [Instead-NG](https://nlbproject.com/dist/instead/) / [Play Market](https://play.google.com/store/apps/details?id=com.nlbhub.instead.launcher) | 3.2.0 | SilentLexx/NLB Project | [Antokolos](https://github.com/Antokolos/instead-android-ng) |
 | **Canoo** (.zip) | [sourceforge](https://sourceforge.net/projects/instead/files/instead/3.2.0/instead-3.2.0-caanoo.zip/download) | 3.2.0 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **Gentoo** (.ebuild) | [instead-wiki](https://instead.syscall.ru/wiki/ru/install/gentoo) | ??? | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
-| **HTML5**/**EMSCRIPTEN** (.zip) | [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/instead-em-3.2.1.zip) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
+| **HTML5**/**Emscripten** (.zip) | [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/instead-em-3.2.1.zip) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **iOS** (.ipa) | [sourceforge](https://sourceforge.net/projects/instead/files/instead/3.2.0/INSTEAD-3.2.0.ipa/download) | 3.2.0 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **macOS**, **OSX** (.dmg)| [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/Instead-3.2.1.dmg) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **Maemo**, **MeeGo** (.deb) | [sourceforge](https://sourceforge.net/projects/instead/files/instead/3.2.0/instead_3.2.0_armel.deb/download) | 3.2.0 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
