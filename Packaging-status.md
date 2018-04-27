@@ -13,7 +13,7 @@
 
 | Platform/OS | Link | Packaging status | Maintainer | on Github |
 | :--- | :---: | :---: | :---: | :---: |
-| **Android** (.apk) | [Instead-NG](https://nlbproject.com/dist/instead/) / [Play Market](https://play.google.com/store/apps/details?id=com.nlbhub.instead.launcher) | 3.2.0 | SilentLexx/NLB Project | [Antokolos](https://github.com/Antokolos/instead-android-ng) |
+| **Android** (.apk) | [Instead-NG](https://nlbproject.com/dist/instead/) / [Play Market](https://play.google.com/store/apps/details?id=com.nlbhub.instead.launcher) | 3.2.1 | SilentLexx/NLB Project | [Antokolos](https://github.com/Antokolos/instead-android-ng) |
 | **Canoo** (.zip) | [sourceforge](https://sourceforge.net/projects/instead/files/instead/3.2.0/instead-3.2.0-caanoo.zip/download) | 3.2.0 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **Gentoo** (.ebuild) | [instead-wiki](https://instead.syscall.ru/wiki/ru/install/gentoo) | ??? | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
 | **HTML5**/**Emscripten** (.zip) | [instead-hub](https://github.com/instead-hub/instead/releases/download/3.2.1/instead-em-3.2.1.zip) | 3.2.1 | [Peter Kosyh](http://syscall.ru/) | [gl00my](http://github.com/gl00my) |
