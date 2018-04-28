@@ -3,6 +3,8 @@
 - https://github.com/instead-hub/instead/releases/download/3.2.1/instead_3.2.1.tar.gz
   - https://github.com/instead-hub/instead/releases/download/3.2.1/instead_3.2.1.tar.gz.asc
 
+*Forum topic*: http://instead-games.ru/forum/index.php?p=/discussion/578/instead-3-2-1
+
 ***Official binary builds***:
 
 - https://github.com/instead-hub/instead/releases/
